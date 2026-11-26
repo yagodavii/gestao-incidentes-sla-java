@@ -1,0 +1,8 @@
+services:
+  incident-management:
+    build: .
+    ports:
+      - "8081:8081"
+    environment:
+      APP_JWT_SECRET: change-this-value-in-production
+      SPRING_PROFILES_ACTIVE: docker
